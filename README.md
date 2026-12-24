@@ -33,7 +33,7 @@ Java · file-based storage
 **Prerequisites:** a Java Development Kit (JDK)
 
 ```bash
-git clone https://github.com/melonmuse/Library_Management_System.git
+git clone https://github.com/abeer-abushiekah/Library_Management_System.git
 cd Library_Management_System
 javac -cp . Main.java Classes/*.java Interfaces/*.java Exceptions/*.java
 java Main
